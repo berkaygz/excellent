@@ -5246,7 +5246,7 @@ __metadata:
     "@types/node-cron": ^3.0.8
     "@types/oauth": ^0.9.4
     "@types/uuid": ^9.0.2
-    axios: ^1.6.2
+    axios: ^1.10.0
     babel-jest: ^29.7.0
     better-sse: ^0.10.0
     concurrently: ^8.2.1
@@ -5393,7 +5393,7 @@ __metadata:
     "@types/react": ^18.0.17
     "@types/react-dom": ^18.2.17
     autoprefixer: ^10.4.16
-    axios: ^1.6.2
+    axios: ^1.10.0
     postcss: ^8.4.32
     react: ^18.2.0
     react-dom: ^18.2.0
@@ -11403,6 +11403,17 @@ __metadata:
     "@babel/runtime": ^7.15.4
     is-retry-allowed: ^2.2.0
   checksum: 44e574ad559e4ee638e735662e9b9fcb69a1da6652adc3a75ca4b060e0fd40bdd7ac718e7743f51c0dad54149a6f3c09109275bf90298042542e80a17740a4e5
+  languageName: node
+  linkType: hard
+
+"axios@npm:^1.10.0":
+  version: 1.10.0
+  resolution: "axios@npm:1.10.0"
+  dependencies:
+    follow-redirects: ^1.15.6
+    form-data: ^4.0.0
+    proxy-from-env: ^1.1.0
+  checksum: b5fd840d499469bf968e44b8ac96f4b363c6aa4c791a50834c086a7cffbc2d77fe24f27af1aba46c3e1f4840aaf991461fc27537990596b93dea0f4df3245a86
   languageName: node
   linkType: hard
 
